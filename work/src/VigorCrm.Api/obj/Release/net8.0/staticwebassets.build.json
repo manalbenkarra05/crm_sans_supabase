@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "2+XmuCMs98wltlk0+5+6cN0VBAzW4xFKMl8ANmkCWTg=",
+  "Source": "VigorCrm.Api",
+  "BasePath": "_content/VigorCrm.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

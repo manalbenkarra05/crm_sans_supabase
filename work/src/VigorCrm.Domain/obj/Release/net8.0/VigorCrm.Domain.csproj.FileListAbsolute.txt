@@ -1,0 +1,11 @@
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\bin\Release\net8.0\VigorCrm.Domain.deps.json
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\bin\Release\net8.0\VigorCrm.Domain.dll
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\bin\Release\net8.0\VigorCrm.Domain.pdb
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\VigorCrm.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\VigorCrm.Domain.AssemblyInfoInputs.cache
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\VigorCrm.Domain.AssemblyInfo.cs
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\VigorCrm.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\VigorCrm.Domain.dll
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\refint\VigorCrm.Domain.dll
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\VigorCrm.Domain.pdb
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Domain\obj\Release\net8.0\ref\VigorCrm.Domain.dll

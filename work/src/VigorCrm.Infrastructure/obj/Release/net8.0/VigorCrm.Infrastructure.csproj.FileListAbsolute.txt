@@ -1,0 +1,17 @@
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\bin\Release\net8.0\VigorCrm.Infrastructure.deps.json
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\bin\Release\net8.0\VigorCrm.Infrastructure.runtimeconfig.json
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\bin\Release\net8.0\VigorCrm.Infrastructure.dll
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\bin\Release\net8.0\VigorCrm.Infrastructure.pdb
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\bin\Release\net8.0\VigorCrm.Domain.dll
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\bin\Release\net8.0\VigorCrm.Domain.pdb
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.AssemblyInfo.cs
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.E7901097.Up2Date
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.dll
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\refint\VigorCrm.Infrastructure.dll
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.pdb
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\VigorCrm.Infrastructure.genruntimeconfig.cache
+C:\Users\Tassili\Desktop\crm\work\src\VigorCrm.Infrastructure\obj\Release\net8.0\ref\VigorCrm.Infrastructure.dll
